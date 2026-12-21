@@ -1,25 +1,36 @@
 project:
   type: website
+  output-dir: _site
 
 website:
   title: "Praneet Jaswani"
+  description: "R projects and data visualisations on governance, public services and development."
+  site-url: https://praneet10.github.io
+  repo-url: https://github.com/Praneet10/praneet10.github.io
+  repo-actions: [source, issue]
   navbar:
     left:
       - href: index.qmd
         text: Home
+      - href: projects.qmd
+        text: Projects
+      - href: data_vizs.qmd
+        text: Data Visualizations
       - href: about.qmd
         text: About
-      - text: "Projects"
-        menu:
-          - href: HRTS_Data.qmd
-            text: HRTS Data
+    right:
+      - icon: github
+        href: https://github.com/Praneet10
+      - icon: rss
+        href: data_vizs.xml
+  page-footer:
+    center: "Built with R and Quarto · the code for every chart is on its page"
 
 format:
   html:
-    theme: journal
-    toc: true
+    theme: cosmo
     css: styles.css
+    toc: true
 
-editor: visual
-
-
+execute:
+  freeze: auto

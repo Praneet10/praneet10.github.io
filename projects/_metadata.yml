@@ -1,0 +1,13 @@
+# Settings shared by every post in this folder
+author: "Praneet Jaswani"
+format:
+  html:
+    code-fold: true
+    code-summary: "Code"
+    code-tools: true
+    toc: true
+execute:
+  freeze: true      # posts render on your laptop; publishing never re-runs old ones
+  warning: false
+  message: false
+title-block-banner: true

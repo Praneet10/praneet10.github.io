@@ -1,0 +1,55 @@
+---
+# Copy this file into data_vizs/YYYY-MM-short-name/index.qmd (or projects/...) and fill it in.
+title: "A headline that states the finding"
+description: "One line for the listing page."
+date: 2027-01-09
+categories: [India, World Bank Data, Line Graph, "{ggplot2}"]
+image: thumbnail.png
+---
+
+One or two sentences: the question, and what the chart shows.
+
+![](thumbnail.png)
+
+## About the Data
+
+What the data measure, who publishes them, the years and units, and any cleaning choices worth knowing about. Link the source.
+
+### How I made this graphic
+
+Loading packages and data
+
+```{r}
+#| label: setup
+library(tidyverse)
+# raw <- read_csv("my-data.csv")   # keep the data file in this post's folder
+```
+
+Data wrangling
+
+```{r}
+#| label: wrangle
+# df <- raw |> ...
+```
+
+The plot
+
+```{r}
+#| label: plot
+# g <- ggplot(df, aes(...)) + ...
+```
+
+Saving the graphic
+
+```{r}
+#| label: save
+# ggsave("thumbnail.png", g, width = 11, height = 6.5, dpi = 150, bg = "white")
+```
+
+### Session Info
+
+```{r}
+#| label: session
+#| code-fold: false
+sessionInfo()
+```

@@ -1,11 +1,22 @@
 ---
 title: "About"
+toc: false
 ---
 
-# About Me
+<!-- DRAFT written from your CV. Edit before publishing. -->
 
-I am an Economics graduate interested in **data analysis, public policy, and governance**.  
-Tools I use: R, ggplot2, dplyr, Quarto.
+I'm a Master in Public Policy student at the Lee Kuan Yew School of Public Policy, National University of Singapore (2026 to 2028).
 
-*(Add email / CV link here when ready.)*
----
+Before the MPP, I spent about five years working on governance and public service delivery in India:
+
+- **Consultant, Haryana Right to Service Commission** (Oct 2023 to Jul 2026)
+- **Chief Minister's Good Governance Associate**, Nuh district, Haryana (Jul 2019 to Jun 2020)
+- **LAMP Fellow, PRS Legislative Research** (Jun 2018 to Feb 2019)
+
+I hold a BSc in Economics from NMIMS.
+
+This site is where I publish data work in R: cleaning, joining and visualising public data, and replicating published policy evaluations.
+
+**Tools:** R (tidyverse, ggplot2, sf, fixest), Quarto, Git.
+
+<!-- Add LinkedIn and a CV link here. -->

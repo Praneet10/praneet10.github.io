@@ -1,0 +1,15 @@
+---
+title: "Projects"
+listing:
+  contents: projects
+  type: default
+  sort: "date desc"
+  categories: true
+  sort-ui: true
+  filter-ui: true
+  fields: [image, date, title, description, categories]
+  feed: true
+page-layout: full
+title-block-banner: false
+---
+Longer analyses: research questions, replications of published studies, and policy briefs.

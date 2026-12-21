@@ -1,0 +1,115 @@
+---
+title: "Electricity complaints lead revision petitions in Haryana"
+description: "Cumulative revision petitions to the Haryana Right to Service Commission, Aug 2024 to Jul 2025, for the departments that received the most."
+date: 2025-08-15
+categories: [Haryana, Governance, Service Delivery, Line Graph, "{ggplot2}"]
+image: thumbnail.png
+---
+
+<!-- EDIT: one or two sentences on the finding, in your own words. Check the headline against the chart. -->
+
+![](thumbnail.png){fig-alt="Line chart of cumulative revision petitions by department, August 2024 to July 2025"}
+
+## About the Data
+
+Under the Haryana Right to Service Act, 2014, a citizen whose notified service isn't delivered on time can appeal, first to departmental officers and then to the Haryana Right to Service Commission. <!-- EDIT: confirm this description of what a "revision" is. -->
+
+The data are monthly counts of revisions received by the Commission from August 2024 to July 2025, for the departments with the most revisions. The two state power distribution companies, Dakshin Haryana Bijli Vitran Nigam (DHBVN) and Uttar Haryana Bijli Vitran Nigam (UHBVN), are combined here as "Energy".
+
+Source: Haryana Right to Service Commission. <!-- EDIT: name the dashboard or report the figures come from. -->
+
+### How I made this graphic
+
+Loading packages and data
+
+```{r}
+#| label: setup
+library(tidyverse)
+library(readxl)
+library(ggrepel)
+
+raw <- read_excel("Department_Top5_MonthWise.xlsx")
+```
+
+Data wrangling
+
+```{r}
+#| label: wrangle
+revisions <- raw |>
+  mutate(
+    Department = case_when(
+      Department %in% c("Dakshin Haryana Bijli Vitran Nigam-DHBVN",
+                        "Uttar Haryana Bijli Vitran Nigam-UHBVN") ~ "Energy",
+      .default = Department
+    ),
+    Month = my(Month),
+    Revisions_Received = as.numeric(Revisions_Received)
+  ) |>
+  # DHBVN and UHBVN become one "Energy" row per month
+  summarise(Revisions_Received = sum(Revisions_Received), .by = c(Department, Month)) |>
+  arrange(Department, Month) |>
+  mutate(Cumulative_Revisions = cumsum(Revisions_Received), .by = Department)
+
+# Shorter names for the line labels
+short_names <- c(
+  "Revenue & Disaster Management Department" = "Revenue & Disaster Mgmt",
+  "Haryana Shehari Vikas Pradhikaran" = "HSVP (urban development)",
+  "Health Services Department" = "Health Services",
+  "Police Department" = "Police"
+)
+revisions <- revisions |>
+  mutate(Department = coalesce(short_names[Department], Department))
+
+# Label each line at its last point instead of using a legend
+end_labels <- revisions |> slice_max(Month, by = Department)
+months <- sort(unique(revisions$Month))
+```
+
+The plot
+
+```{r}
+#| label: plot
+g <- ggplot(revisions, aes(Month, Cumulative_Revisions, colour = Department)) +
+  geom_line(linewidth = 1.1) +
+  geom_point(size = 2) +
+  geom_text_repel(
+    data = end_labels,
+    aes(label = paste0(Department, " (", Cumulative_Revisions, ")")),
+    hjust = 0, nudge_x = 10, direction = "y", segment.colour = NA,
+    size = 3.6, fontface = "bold"
+  ) +
+  scale_x_date(breaks = months, date_labels = "%b\n%Y",
+               expand = expansion(mult = c(0.02, 0.32))) +
+  scale_y_continuous(labels = scales::label_comma()) +
+  scale_colour_brewer(palette = "Dark2", guide = "none") +
+  labs(
+    title = "Cumulative revision petitions to the Haryana Right to Service Commission",
+    subtitle = "Departments with the most revisions, August 2024 to July 2025. DHBVN and UHBVN are combined as Energy.",
+    x = NULL, y = "Cumulative revisions received",
+    caption = "Data: Haryana Right to Service Commission  |  Graphic: Praneet Jaswani"
+  ) +
+  theme_minimal(base_size = 12) +
+  theme(
+    panel.grid.minor = element_blank(),
+    panel.grid.major.x = element_blank(),
+    plot.title = element_text(face = "bold", size = 15),
+    plot.subtitle = element_text(colour = "grey35"),
+    plot.caption = element_text(colour = "grey45"),
+    plot.title.position = "plot"
+  )
+```
+
+Saving the graphic
+
+```{r}
+#| label: save
+ggsave("thumbnail.png", g, width = 11, height = 6.5, dpi = 150, bg = "white")
+```
+
+### Session Info
+
+```{r}
+#| label: session
+#| code-fold: false
+sessionInfo()
+```

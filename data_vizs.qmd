@@ -1,0 +1,15 @@
+---
+title: "Data Visualizations"
+listing:
+  contents: data_vizs
+  type: default
+  sort: "date desc"
+  categories: true
+  sort-ui: true
+  filter-ui: true
+  fields: [image, date, title, description, categories]
+  feed: true
+page-layout: full
+title-block-banner: false
+---
+One chart per post, from public data, with the full R code that made it.

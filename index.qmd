@@ -1,9 +1,21 @@
 ---
-title: "Home"
+title: "Praneet Jaswani"
+subtitle: "Governance, public services and development, in data"
+toc: false
+listing:
+  - id: latest
+    contents: [projects, data_vizs]
+    type: grid
+    sort: "date desc"
+    max-items: 6
+    fields: [image, date, title, description]
 ---
 
-# Welcome
+I worked for five years on governance and public service delivery in India, most recently with the Haryana Right to Service Commission. I'm now a Master in Public Policy student at the Lee Kuan Yew School of Public Policy, NUS.
 
-This is my personal website, built with **Quarto** and deployed using **GitHub Pages**.  
+This site collects my work in R: [Projects](projects.qmd) are longer analyses and replications, and [Data Visualizations](data_vizs.qmd) are single charts, each with the full code that made it.
 
-Here I will share my R projects and visualizations.
+## Latest
+
+::: {#latest}
+:::
