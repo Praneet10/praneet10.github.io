@@ -1,9 +1,15 @@
 ---
-title: "Home"
+title: "Data stories"
+subtitle: "Governance and public services in India, told with simple charts."
+listing:
+  contents: stories
+  type: default
+  sort: "date desc"
+  categories: true
+  fields: [image, date, title, description, reading-time]
+  feed: true
+page-layout: full
+title-block-banner: false
 ---
 
-# Welcome
-
-This is my personal website, built with **Quarto** and deployed using **GitHub Pages**.  
-
-Here I will share my R projects and visualizations.
+I spent five years working on governance and public service delivery in India, most recently at the Haryana Right to Service Commission. Here I use public data and R to tell short stories about how public services work. Each story uses a few simple charts, and you can click "Show the code" under any of them to see how it was made.

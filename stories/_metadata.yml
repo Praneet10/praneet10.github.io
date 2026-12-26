@@ -1,0 +1,13 @@
+# Settings shared by every story
+author: "Praneet Jaswani"
+format:
+  html:
+    toc: false
+    code-fold: true
+    code-summary: "Show the code"
+    fig-width: 9
+    fig-height: 5
+execute:
+  freeze: true      # stories render on your laptop; publishing never re-runs old code
+  warning: false
+  message: false

@@ -1,25 +1,33 @@
 project:
   type: website
+  output-dir: _site
 
 website:
   title: "Praneet Jaswani"
+  description: "Short data stories on governance and public services in India, made in R."
+  site-url: https://praneet10.github.io
+  repo-url: https://github.com/Praneet10/praneet10.github.io
   navbar:
     left:
       - href: index.qmd
-        text: Home
+        text: Stories
       - href: about.qmd
         text: About
-      - text: "Projects"
-        menu:
-          - href: HRTS_Data.qmd
-            text: HRTS Data
+    right:
+      - icon: github
+        href: https://github.com/Praneet10
+      - icon: rss
+        href: index.xml
+  page-footer:
+    left: "Praneet Jaswani"
+    right: "Made with R and Quarto. Every chart has a Show the code button."
 
 format:
   html:
-    theme: journal
-    toc: true
+    theme: litera
     css: styles.css
+    toc: false
+    fig-align: center
 
-editor: visual
-
-
+execute:
+  freeze: auto
