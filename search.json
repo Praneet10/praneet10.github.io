@@ -1,37 +1,16 @@
 [
   {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Data stories",
+    "section": "",
+    "text": "I spent five years working on governance and public service delivery in India, most recently at the Haryana Right to Service Commission. Here I use public data and R to tell short stories about how public services work. Each story uses a few simple charts, and you can click “Show the code” under any of them to see how it was made.\n\n\n\n\n\n\n\n\nNo matching items"
+  },
+  {
     "objectID": "about.html",
     "href": "about.html",
     "title": "About",
     "section": "",
-    "text": "I am an Economics graduate interested in data analysis, public policy, and governance.\nTools I use: R, ggplot2, dplyr, Quarto."
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Home",
-    "section": "",
-    "text": "Welcome\nThis is my personal website, built with Quarto and deployed using GitHub Pages.\nHere I will share my R projects and visualizations."
-  },
-  {
-    "objectID": "HRTS_Data.html",
-    "href": "HRTS_Data.html",
-    "title": "HRTS Data Projects",
-    "section": "",
-    "text": "Here I showcase analyses and visualizations built with R + ggplot2 on HRTS data.\n\n\n\n(demo coming soon)\n\n\n\n\nlibrary(ggplot2) library(dplyr) library(readxl) library(lubridate) library(RColorBrewer)"
-  },
-  {
-    "objectID": "HRTS_Data.html#project-1-appeals-heatmap",
-    "href": "HRTS_Data.html#project-1-appeals-heatmap",
-    "title": "HRTS Data Projects",
-    "section": "",
-    "text": "(demo coming soon)"
-  },
-  {
-    "objectID": "HRTS_Data.html#project-2-revision-snake-graph",
-    "href": "HRTS_Data.html#project-2-revision-snake-graph",
-    "title": "HRTS Data Projects",
-    "section": "",
-    "text": "library(ggplot2) library(dplyr) library(readxl) library(lubridate) library(RColorBrewer)"
+    "text": "I’m a Master in Public Policy student at the Lee Kuan Yew School of Public Policy, National University of Singapore (2026 to 2028).\nBefore the MPP, I spent about five years working on governance and public service delivery in India:\n\nConsultant, Haryana Right to Service Commission (Oct 2023 to Jul 2026)\nChief Minister’s Good Governance Associate, Nuh district, Haryana (Jul 2019 to Jun 2020)\nLAMP Fellow, PRS Legislative Research (Jun 2018 to Feb 2019)\n\nI hold a BSc in Economics from NMIMS.\nThis site is where I publish data work in R: cleaning, joining and visualising public data, and replicating published policy evaluations.\nTools: R (tidyverse, ggplot2), Quarto, Git."
   }
 ]
