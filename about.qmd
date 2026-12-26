@@ -15,7 +15,7 @@ Before the MPP, I spent about five years working on governance and public servic
 
 I hold a BSc in Economics from NMIMS.
 
-This site is where I publish data work in R: cleaning, joining and visualising public data, and replicating published policy evaluations.
+This site is where I publish data work in R: cleaning, joining and visualising public data.
 
 **Tools:** R (tidyverse, ggplot2), Quarto, Git.
 
