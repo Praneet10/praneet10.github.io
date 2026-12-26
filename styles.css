@@ -1,4 +1,6 @@
-/* Minimal tweaks on top of the cosmo theme */
-.navbar-brand { font-weight: 700; }
-.quarto-post .listing-title { font-weight: 600; }
-.quarto-post img.thumbnail-image { object-fit: cover; }
+/* Keep stories easy to read */
+main.content { max-width: 760px; }
+.quarto-title .subtitle { color: #6c757d; }
+p { line-height: 1.7; }
+figure img, .cell-output-display img { border-radius: 4px; }
+.listing-description { color: #495057; }

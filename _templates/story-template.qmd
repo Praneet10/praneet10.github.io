@@ -1,0 +1,45 @@
+---
+# Copy to stories/YYYY-MM-short-name/index.qmd and fill in.
+title: "A headline that says what you found"
+description: "One sentence for the list on the home page."
+date: 2027-01-09
+categories: [Haryana, Governance]
+image: chart-1.png      # the first chart doubles as the thumbnail
+---
+
+Open with the question and why it matters, in two or three sentences.
+
+```{r}
+#| label: setup
+#| include: false
+library(tidyverse)
+theme_set(theme_minimal(base_size = 13) +
+            theme(panel.grid.minor = element_blank(),
+                  plot.title = element_text(face = "bold"),
+                  plot.title.position = "plot"))
+# raw <- read_csv("my-data.csv")   # keep the data in this story's folder
+```
+
+## First finding, as a sentence
+
+A short paragraph explaining what the chart shows.
+
+```{r}
+#| label: chart-1
+# Keep charts simple: one message each, a clear title, a source line.
+# g1 <- ggplot(...) + labs(title = "...", caption = "Source: ...")
+# ggsave("chart-1.png", g1, width = 9, height = 5, dpi = 150, bg = "white")
+# g1
+```
+
+## Second finding
+
+Another short paragraph and another simple chart.
+
+## What this means
+
+Two or three sentences: the takeaway, and what you would want to know next.
+
+---
+
+**Data:** name the source, link it and give the date you downloaded it. If you reuse a chart idea or data from Data For India, credit and link the original article (their work is CC BY 4.0).
