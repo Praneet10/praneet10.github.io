@@ -4,6 +4,7 @@ description: "Which departments drew the most revision petitions between August 
 date: 2025-08-15
 categories: [Haryana, Governance, Service delivery]
 image: chart-1.png
+draft: true   # hidden until "What this means" is written; delete this line to show it
 ---
 
 Under the Haryana Right to Service Act, 2014, a citizen whose notified service isn't delivered on time can appeal, first within the department and then to the Haryana Right to Service Commission. The number of these revision petitions shows where delivery breaks down most often. <!-- EDIT: check this in your own words. -->
