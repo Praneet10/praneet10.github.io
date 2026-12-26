@@ -17,6 +17,6 @@ I hold a BSc in Economics from NMIMS.
 
 This site is where I publish data work in R: cleaning, joining and visualising public data, and replicating published policy evaluations.
 
-**Tools:** R (tidyverse, ggplot2, sf, fixest), Quarto, Git.
+**Tools:** R (tidyverse, ggplot2), Quarto, Git.
 
 <!-- Add LinkedIn and a CV link here. -->
